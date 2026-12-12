@@ -2,8 +2,6 @@
 
 A production-style DevOps project that deploys a three-tier web application (frontend, backend, database) on **Amazon EKS** using **Docker**, **Amazon ECR**, **Kubernetes**, and a **Jenkins** CI/CD pipeline.
 
-> Based on [TWSThreeTierAppChallenge](https://github.com/LondheShubham153/TWSThreeTierAppChallenge) by LondheShubham153. The application code originates from that project; the deployment setup and pipelines in this repository are my own work.
-
 ---
 
 ## Architecture
