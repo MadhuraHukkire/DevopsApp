@@ -4,19 +4,6 @@ A production-style DevOps project that deploys a three-tier web application (fro
 
 ---
 
-## Architecture
-
-Developer --> GitHub --> Jenkins --> Docker Build --> Amazon ECR
-                                                         |
-                                                         v
-                          +--------------- Amazon EKS Cluster ---------------+
-                          |                                                   |
-   User --> Ingress/LB -->|  Frontend Pod  -->  Backend Pod  -->  Database    |
-                          |  (React)            (Node.js API)     (MongoDB)   |
-                          +---------------------------------------------------+
-
----
-
 ## Tech Stack
 
 - **Cloud:** AWS (EKS, ECR, EC2, IAM, VPC, ELB)
@@ -25,31 +12,6 @@ Developer --> GitHub --> Jenkins --> Docker Build --> Amazon ECR
 - **CI/CD:** Jenkins (declarative pipeline)
 - **Version Control:** Git, GitHub
 - **Application:** React frontend, Node.js backend, MongoDB database
-
----
-
-## Project Structure
-
-
-├── frontend/                 # Frontend source + Dockerfile
-├── backend/                  # Backend source + Dockerfile
-├── Kubernetes-Manifests-file/
-│   ├── Database/             # DB deployment, service, secret, PV/PVC
-│   ├── Backend/              # Backend deployment and service
-│   ├── Frontend/             # Frontend deployment and service
-│   └── ingress.yaml          # Ingress rules
-├── Jenkinsfile               # CI/CD pipeline definition
-└── README.md
-
----
-
-## Future Improvements
-
-- Provision infrastructure with Terraform
-- Add monitoring with Prometheus and Grafana
-- Add HTTPS with cert-manager and a custom domain via Route 53
-- Add image vulnerability scanning (Trivy) to the pipeline
-- Move to GitOps with Argo CD
 
 ---
 
