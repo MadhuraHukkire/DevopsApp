@@ -15,18 +15,6 @@ Developer --> GitHub --> Jenkins --> Docker Build --> Amazon ECR
                           |  (React)            (Node.js API)     (MongoDB)   |
                           +---------------------------------------------------+
 
-
----
-
-
-**Three tiers:**
-
-| Tier  | Role | Kubernetes Resources |
-|------|------|----------------------|
-| Frontend | User interface | Deployment, Service |
-| Backend | REST API / business logic | Deployment, Service |
-| Database | Persistent data storage | Deployment/StatefulSet, Service, PV/PVC, Secret |
-
 ---
 
 ## Tech Stack
